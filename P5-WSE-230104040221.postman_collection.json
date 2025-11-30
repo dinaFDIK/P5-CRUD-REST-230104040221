@@ -1,0 +1,51 @@
+{
+	"info": {
+		"_postman_id": "25aac2de-a1ef-4b91-99ab-8f6d7196f6f9",
+		"name": "P5-WSE-230104040221",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48865111",
+		"_collection_link": "https://lunar-module-observer-68935205-9488979.postman.co/workspace/TIA_Dina-Muzaina-Aqillah's-Work~e1ac66de-7e27-42ce-8691-d8df636e2e19/collection/48865111-25aac2de-a1ef-4b91-99ab-8f6d7196f6f9?action=share&source=collection_link&creator=48865111"
+	},
+	"item": [
+		{
+			"name": "GET All",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "CREATE Products",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "GET by ID",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "PUT Update",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE Products",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
